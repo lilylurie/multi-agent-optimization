@@ -1,0 +1,207 @@
+{
+ "summary": {
+  "greedy": {
+   "seeds": 5,
+   "fitness": {
+    "mean": 182.5000000000004,
+    "median": 182.3000000000004,
+    "std": 0.2738612787525831,
+    "best": 182.8000000000004,
+    "worst": 182.3000000000004
+   },
+   "served_mean": 224.4,
+   "satisfied_mean": 224.4,
+   "quota_over_mean": 0.0,
+   "dups_mean": 0.0,
+   "time_mean": 0.008121491799829527
+  },
+  "english": {
+   "seeds": 5,
+   "fitness": {
+    "mean": 182.26000000000042,
+    "median": 182.20000000000041,
+    "std": 0.6618156843109757,
+    "best": 183.20000000000041,
+    "worst": 181.4000000000004
+   },
+   "served_mean": 225.0,
+   "satisfied_mean": 225.0,
+   "quota_over_mean": 0.0,
+   "dups_mean": 0.0,
+   "time_mean": 0.5591296752041671
+  },
+  "vickrey": {
+   "seeds": 5,
+   "fitness": {
+    "mean": 182.26000000000042,
+    "median": 182.20000000000041,
+    "std": 0.6618156843109757,
+    "best": 183.20000000000041,
+    "worst": 181.4000000000004
+   },
+   "served_mean": 225.0,
+   "satisfied_mean": 225.0,
+   "quota_over_mean": 0.0,
+   "dups_mean": 0.0,
+   "time_mean": 0.5516720000043278
+  }
+ },
+ "rows": {
+  "greedy": [
+   {
+    "seed": 42,
+    "fitness": 182.3000000000004,
+    "score": 182.3000000000004,
+    "served": 224,
+    "satisfied": 224,
+    "quota_over": 0.0,
+    "dups": 0,
+    "time": 0.028112874992075376
+   },
+   {
+    "seed": 43,
+    "fitness": 182.3000000000004,
+    "score": 182.3000000000004,
+    "served": 224,
+    "satisfied": 224,
+    "quota_over": 0.0,
+    "dups": 0,
+    "time": 0.003115667001111433
+   },
+   {
+    "seed": 44,
+    "fitness": 182.3000000000004,
+    "score": 182.3000000000004,
+    "served": 224,
+    "satisfied": 224,
+    "quota_over": 0.0,
+    "dups": 0,
+    "time": 0.0030753750033909455
+   },
+   {
+    "seed": 45,
+    "fitness": 182.8000000000004,
+    "score": 182.8000000000004,
+    "served": 225,
+    "satisfied": 225,
+    "quota_over": 0.0,
+    "dups": 0,
+    "time": 0.003202708001481369
+   },
+   {
+    "seed": 46,
+    "fitness": 182.8000000000004,
+    "score": 182.8000000000004,
+    "served": 225,
+    "satisfied": 225,
+    "quota_over": 0.0,
+    "dups": 0,
+    "time": 0.003100834001088515
+   }
+  ],
+  "english": [
+   {
+    "seed": 42,
+    "fitness": 181.4000000000004,
+    "score": 181.4000000000004,
+    "served": 224,
+    "satisfied": 224,
+    "quota_over": 0.0,
+    "dups": 0,
+    "time": 0.560767750008381
+   },
+   {
+    "seed": 43,
+    "fitness": 183.20000000000041,
+    "score": 183.20000000000041,
+    "served": 227,
+    "satisfied": 227,
+    "quota_over": 0.0,
+    "dups": 0,
+    "time": 0.5518417499988573
+   },
+   {
+    "seed": 44,
+    "fitness": 182.0000000000004,
+    "score": 182.0000000000004,
+    "served": 224,
+    "satisfied": 224,
+    "quota_over": 0.0,
+    "dups": 0,
+    "time": 0.5584459170058835
+   },
+   {
+    "seed": 45,
+    "fitness": 182.5000000000004,
+    "score": 182.5000000000004,
+    "served": 225,
+    "satisfied": 225,
+    "quota_over": 0.0,
+    "dups": 0,
+    "time": 0.5494411250110716
+   },
+   {
+    "seed": 46,
+    "fitness": 182.20000000000041,
+    "score": 182.20000000000041,
+    "served": 225,
+    "satisfied": 225,
+    "quota_over": 0.0,
+    "dups": 0,
+    "time": 0.5751518339966424
+   }
+  ],
+  "vickrey": [
+   {
+    "seed": 42,
+    "fitness": 181.4000000000004,
+    "score": 181.4000000000004,
+    "served": 224,
+    "satisfied": 224,
+    "quota_over": 0.0,
+    "dups": 0,
+    "time": 0.554106415991555
+   },
+   {
+    "seed": 43,
+    "fitness": 183.20000000000041,
+    "score": 183.20000000000041,
+    "served": 227,
+    "satisfied": 227,
+    "quota_over": 0.0,
+    "dups": 0,
+    "time": 0.5485562500107335
+   },
+   {
+    "seed": 44,
+    "fitness": 182.0000000000004,
+    "score": 182.0000000000004,
+    "served": 224,
+    "satisfied": 224,
+    "quota_over": 0.0,
+    "dups": 0,
+    "time": 0.5497816249990137
+   },
+   {
+    "seed": 45,
+    "fitness": 182.5000000000004,
+    "score": 182.5000000000004,
+    "served": 225,
+    "satisfied": 225,
+    "quota_over": 0.0,
+    "dups": 0,
+    "time": 0.5473478750063805
+   },
+   {
+    "seed": 46,
+    "fitness": 182.20000000000041,
+    "score": 182.20000000000041,
+    "served": 225,
+    "satisfied": 225,
+    "quota_over": 0.0,
+    "dups": 0,
+    "time": 0.5585678340139566
+   }
+  ]
+ }
+}

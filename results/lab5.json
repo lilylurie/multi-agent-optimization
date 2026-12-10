@@ -1,0 +1,52 @@
+{
+ "n_seeds": 5,
+ "base_fitness": 182.3000000000004,
+ "descents": {
+  "best_improvement": {
+   "fitness_mean": 182.3000000000004,
+   "fitness_std": 0.0,
+   "improvements_mean": 0.0,
+   "time_mean": 0.004485283204121515,
+   "worsened_share": 0.0,
+   "start_fitness": 182.3000000000004
+  },
+  "first_improvement": {
+   "fitness_mean": 182.3000000000004,
+   "fitness_std": 0.0,
+   "improvements_mean": 0.0,
+   "time_mean": 0.004497324998374097,
+   "worsened_share": 0.0,
+   "start_fitness": 182.3000000000004
+  },
+  "stochastic": {
+   "fitness_mean": 182.3000000000004,
+   "fitness_std": 0.0,
+   "improvements_mean": 0.0,
+   "time_mean": 0.0177692913915962,
+   "worsened_share": 0.0,
+   "start_fitness": 182.3000000000004
+  }
+ },
+ "random_start_descents": {
+  "best_improvement": {
+   "start": -1479.0499999999997,
+   "finish": 172.0000000000003,
+   "gain": 1651.05
+  },
+  "first_improvement": {
+   "start": -1479.0499999999997,
+   "finish": 171.90000000000032,
+   "gain": 1650.95
+  },
+  "stochastic": {
+   "start": -1479.0499999999997,
+   "finish": 169.7000000000003,
+   "gain": 1648.75
+  }
+ },
+ "embedding": {
+  "no_refinement": 182.3000000000004,
+  "only_at_end": 182.3000000000004,
+  "memetic_every100": 183.3000000000004
+ }
+}
